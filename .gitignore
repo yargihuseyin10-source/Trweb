@@ -1,0 +1,15 @@
+# Node / npm
+node_modules/
+npm-debug.log*
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Dist
+dist/

@@ -1,0 +1,1 @@
+console.log('Telefon Tamir & Alım-Satım sitesi hazır.');
